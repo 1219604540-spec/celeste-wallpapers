@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Celeste — Five Element Wallpapers for 2027, Year of the Goat</title>
+<meta name="description" content="Original wallpapers built around the two elements you were born into. Five palettes, phone, tablet and desktop files, instant download.">
+<style>
+  :root{
+    --ink:#14100E;
+    --ink-2:#1D1815;
+    --line:rgba(237,230,218,.14);
+    --paper:#EDE6DA;
+    --muted:#A79C8D;
+    --gold:#C8A96B;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;background:var(--ink);color:var(--paper);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,.serif{font-family:Georgia,"Times New Roman",serif;font-weight:400;letter-spacing:.01em}
+  a{color:inherit}
+  img{display:block;max-width:100%}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+
+  /* header */
+  header{position:sticky;top:0;z-index:30;background:rgba(20,16,14,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:66px}
+  .brand{font-family:Georgia,serif;font-size:21px;letter-spacing:.22em;text-transform:uppercase}
+  .nav-links{display:flex;gap:30px;font-size:14px;letter-spacing:.06em;color:var(--muted)}
+  .nav-links a{text-decoration:none}
+  .nav-links a:hover{color:var(--paper)}
+  @media(max-width:760px){.nav-links{display:none}}
+
+  /* hero */
+  .hero{padding:96px 0 72px;border-bottom:1px solid var(--line)}
+  .eyebrow{font-size:12px;letter-spacing:.28em;text-transform:uppercase;color:var(--gold);margin:0 0 26px}
+  .hero h1{font-size:clamp(38px,6vw,68px);line-height:1.08;margin:0 0 26px;max-width:16ch}
+  .hero p{color:var(--muted);max-width:56ch;margin:0 0 18px;font-size:18px}
+  .hero-split{display:grid;grid-template-columns:1.15fr .85fr;gap:64px;align-items:center}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;border:1px solid var(--line)}
+  @media(max-width:900px){.hero-split{grid-template-columns:1fr;gap:40px}.hero{padding:64px 0 56px}}
+
+  .btn{
+    display:inline-block;border:1px solid var(--gold);color:var(--gold);
+    padding:13px 30px;font-size:13px;letter-spacing:.16em;text-transform:uppercase;
+    text-decoration:none;transition:.2s;margin-top:14px
+  }
+  .btn:hover{background:var(--gold);color:var(--ink)}
+  .btn-solid{background:var(--gold);color:var(--ink)}
+  .btn-solid:hover{background:#d8bc80}
+
+  .meta-row{display:flex;flex-wrap:wrap;gap:26px;margin-top:44px;font-size:13px;color:var(--muted);letter-spacing:.04em}
+  .meta-row span{display:flex;align-items:center;gap:8px}
+  .dot{width:4px;height:4px;background:var(--gold);border-radius:50%;display:inline-block}
+
+  /* section */
+  section{padding:88px 0;border-bottom:1px solid var(--line)}
+  .sec-head{margin-bottom:52px;max-width:62ch}
+  .sec-head h2{font-size:clamp(28px,3.6vw,42px);margin:0 0 16px}
+  .sec-head p{color:var(--muted);margin:0}
+
+  /* collection */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:44px 40px}
+  @media(max-width:820px){.grid{grid-template-columns:1fr;gap:52px}}
+  .card{display:flex;flex-direction:column}
+  .card-img{border:1px solid var(--line);background:var(--ink-2);overflow:hidden}
+  .card-img img{width:100%;transition:transform .6s ease}
+  .card:hover .card-img img{transform:scale(1.03)}
+  .card-body{padding-top:22px;display:flex;flex-direction:column;gap:10px;flex:1}
+  .card h3{font-size:26px;margin:0}
+  .pair{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+  .card p{color:var(--muted);font-size:15px;margin:0}
+  .card-foot{display:flex;align-items:center;justify-content:space-between;margin-top:auto;padding-top:18px;border-top:1px solid var(--line);margin-top:20px}
+  .price{font-family:Georgia,serif;font-size:22px}
+  .files{font-size:12px;color:var(--muted);letter-spacing:.1em;text-transform:uppercase}
+  .buy{font-size:12px;letter-spacing:.16em;text-transform:uppercase;text-decoration:none;color:var(--gold);border-bottom:1px solid transparent;padding-bottom:2px}
+  .buy:hover{border-bottom-color:var(--gold)}
+
+  /* bundle */
+  .bundle{background:var(--ink-2);border:1px solid var(--line);padding:52px;display:grid;grid-template-columns:1.3fr 1fr;gap:44px;align-items:center}
+  @media(max-width:820px){.bundle{grid-template-columns:1fr;padding:36px 26px;gap:28px}}
+  .bundle h3{font-size:32px;margin:0 0 14px}
+  .bundle p{color:var(--muted);margin:0 0 8px;font-size:16px}
+  .bundle-price{text-align:right}
+  @media(max-width:820px){.bundle-price{text-align:left}}
+  .bundle-price .was{color:var(--muted);text-decoration:line-through;font-size:16px}
+  .bundle-price .now{font-family:Georgia,serif;font-size:46px;line-height:1;display:block;margin:6px 0 4px}
+  .save{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+
+  /* how to choose */
+  .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:36px;margin-bottom:56px}
+  @media(max-width:820px){.steps{grid-template-columns:1fr;gap:28px}}
+  .step .n{font-family:Georgia,serif;color:var(--gold);font-size:15px;letter-spacing:.2em;margin-bottom:10px}
+  .step h3{font-size:20px;margin:0 0 10px}
+  .step p{color:var(--muted);font-size:15px;margin:0}
+
+  table{width:100%;border-collapse:collapse;font-size:15px}
+  th,td{text-align:left;padding:14px 16px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);font-weight:500}
+  td:first-child{color:var(--paper);white-space:nowrap}
+  td{color:var(--muted)}
+
+  /* includes */
+  .includes{display:grid;grid-template-columns:1fr 1fr;gap:12px 44px}
+  @media(max-width:760px){.includes{grid-template-columns:1fr}}
+  .inc{display:flex;gap:14px;padding:13px 0;border-bottom:1px solid var(--line);font-size:15px;color:var(--muted)}
+  .inc b{color:var(--paper);font-weight:500;display:block;margin-bottom:2px}
+
+  /* custom */
+  .custom{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  @media(max-width:820px){.custom{grid-template-columns:1fr;gap:32px}}
+  .custom h2{font-size:clamp(28px,3.6vw,42px);margin:0 0 18px}
+  .custom p{color:var(--muted);margin:0 0 14px}
+
+  footer{padding:64px 0 80px;font-size:14px;color:var(--muted)}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:40px;margin-bottom:44px}
+  @media(max-width:760px){.foot-grid{grid-template-columns:1fr;gap:28px}}
+  footer a{text-decoration:none;color:var(--muted)}
+  footer a:hover{color:var(--paper)}
+  .foot-title{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--paper);margin-bottom:14px}
+  .legal{border-top:1px solid var(--line);padding-top:26px;font-size:12.5px;line-height:1.7}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <div class="brand">Celeste</div>
+    <nav class="nav-links">
+      <a href="#collection">Collection</a>
+      <a href="#choose">How to choose</a>
+      <a href="#custom">Custom</a>
+      <a href="#delivery">Delivery</a>
+    </nav>
+  </div>
+</header>
+
+<div class="hero">
+  <div class="wrap hero-split">
+    <div>
+      <p class="eyebrow">2027 · Year of the Goat</p>
+      <h1>Wallpapers for the two elements you were born into.</h1>
+      <p>Five palettes. Each one pairs the element that feeds you with the one it feeds. No symbols you have to explain, no lucky charms — just colour that belongs to you, drawn for your phone, your tablet and your desk.</p>
+      <a class="btn btn-solid" href="#collection">See the collection</a>
+      <div class="meta-row">
+        <span><i class="dot"></i> iPhone &amp; Android</span>
+        <span><i class="dot"></i> iPad &amp; tablet</span>
+        <span><i class="dot"></i> Mac &amp; PC up to 4K</span>
+        <span><i class="dot"></i> Instant download</span>
+      </div>
+    </div>
+    <div class="hero-img">
+      <img src="fire-earth-cover.jpg" alt="Fire and Earth wallpaper set shown on a phone, tablet and desktop">
+    </div>
+  </div>
+</div>
+
+<section id="collection">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>The collection</h2>
+      <p>Each set is one palette, drawn at three sizes. You get every file in the set the moment you buy — no subscription, no licence key.</p>
+    </div>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="card-img"><img src="fire-earth-mockup.jpg" alt="Fire + Earth wallpaper set"></div>
+        <div class="card-body">
+          <span class="pair">Fire feeds Earth</span>
+          <h3>Fire + Earth</h3>
+          <p>Soft violet cloud and a warmer vermilion, both with a hand-drawn goat in the centre. The most popular pairing in the set.</p>
+          <div class="card-foot">
+            <div><span class="price">$16</span> <span class="files">&nbsp;· 12 files</span></div>
+            <a class="buy" href="#buy-fire-earth">Buy</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="metal-water-mockup.jpg" alt="Metal + Water wallpaper set"></div>
+        <div class="card-body">
+          <span class="pair">Metal feeds Water</span>
+          <h3>Metal + Water</h3>
+          <p>Navy waves under silver light, or a paler blue for daylight. Quiet, cool, and the easiest palette to live with for a year.</p>
+          <div class="card-foot">
+            <div><span class="price">$16</span> <span class="files">&nbsp;· 12 files</span></div>
+            <a class="buy" href="#buy-metal-water">Buy</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="metal-earth-mockup.jpg" alt="Metal + Earth wallpaper set"></div>
+        <div class="card-body">
+          <span class="pair">Earth feeds Metal</span>
+          <h3>Metal + Earth</h3>
+          <p>Ochre and old gold, with four goat variants — including a curled-horn version drawn only for the phone size.</p>
+          <div class="card-foot">
+            <div><span class="price">$16</span> <span class="files">&nbsp;· 7 files</span></div>
+            <a class="buy" href="#buy-metal-earth">Buy</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="wood-fire-mockup.jpg" alt="Wood + Fire wallpaper set"></div>
+        <div class="card-body">
+          <span class="pair">Wood feeds Fire</span>
+          <h3>Wood + Fire</h3>
+          <p>Deep forest with a red saddle, or warm gold dawn over green. The most saturated set — best on an OLED screen.</p>
+          <div class="card-foot">
+            <div><span class="price">$16</span> <span class="files">&nbsp;· 8 files</span></div>
+            <a class="buy" href="#buy-wood-fire">Buy</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="card">
+        <div class="card-img"><img src="wood-water-mockup.jpg" alt="Wood + Water wallpaper set"></div>
+        <div class="card-body">
+          <span class="pair">Water feeds Wood</span>
+          <h3>Wood + Water</h3>
+          <p>Teal mist over a stream, softest of the five. Phone only for now — tablet and desktop files are being drawn.</p>
+          <div class="card-foot">
+            <div><span class="price">$16</span> <span class="files">&nbsp;· 6 files</span></div>
+            <a class="buy" href="#buy-wood-water">Buy</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="bundle">
+      <div>
+        <h3>All five sets</h3>
+        <p>Every palette, every size — 45 files in total, including the ones still being added. One download, yours to keep.</p>
+        <p>Bought separately this is $80.</p>
+      </div>
+      <div class="bundle-price">
+        <span class="was">$80</span>
+        <span class="now">$49</span>
+        <span class="save">Save $31</span>
+        <div style="margin-top:22px"><a class="btn btn-solid" href="#buy-bundle">Get the full set</a></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="choose">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>How to pick yours</h2>
+      <p>You do not need to know anything about Chinese astrology. You need two words, and most people already know them.</p>
+    </div>
+
+    <div class="steps">
+      <div class="step">
+        <div class="n">01</div>
+        <h3>Find your two elements</h3>
+        <p>In the tradition, your birth chart names one element that supports you and one that you support. If you have had a reading, the two words you were given are all you need.</p>
+      </div>
+      <div class="step">
+        <div class="n">02</div>
+        <h3>Match the pair</h3>
+        <p>Each set is named for a pair, in the order they feed each other. Fire + Earth means fire feeds earth. If your reading gave you the reverse order, take that set — the pairing is the same.</p>
+      </div>
+      <div class="step">
+        <div class="n">03</div>
+        <h3>Or ask me</h3>
+        <p>If you were never given a pair, write to me with your birth date and I will tell you which set to take. No charge, and it takes a day at most.</p>
+      </div>
+    </div>
+
+    <table>
+      <thead>
+        <tr><th>If your reading gave you</th><th>Take this set</th><th>Direction</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Fire and Earth</td><td>Fire + Earth</td><td>Fire feeds Earth</td></tr>
+        <tr><td>Metal and Water</td><td>Metal + Water</td><td>Metal feeds Water</td></tr>
+        <tr><td>Metal and Earth</td><td>Metal + Earth</td><td>Earth feeds Metal</td></tr>
+        <tr><td>Wood and Fire</td><td>Wood + Fire</td><td>Wood feeds Fire</td></tr>
+        <tr><td>Wood and Water</td><td>Wood + Water</td><td>Water feeds Wood</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>What you get</h2>
+      <p>Every purchase is a download of finished image files. Nothing to install, nothing that expires.</p>
+    </div>
+    <div class="includes">
+      <div class="inc"><div><b>Phone files</b>1290 × 2796, drawn for tall screens. Fits iPhone and most Android phones.</div></div>
+      <div class="inc"><div><b>Tablet files</b>2732 × 2048 landscape.</div></div>
+      <div class="inc"><div><b>Desktop files</b>3840 × 2160, full 4K.</div></div>
+      <div class="inc"><div><b>No watermark</b>Not on the artwork, not in a corner, nowhere.</div></div>
+      <div class="inc"><div><b>No text on the image</b>Nothing to crop out or hide behind an icon.</div></div>
+      <div class="inc"><div><b>Instant delivery</b>The download link appears the second payment clears, and again in your receipt email.</div></div>
+      <div class="inc"><div><b>Personal licence</b>Use on every device you own. Not for resale or redistribution.</div></div>
+      <div class="inc"><div><b>Free re-download</b>Lost the files? Write to me, I send them again.</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="custom">
+  <div class="wrap custom">
+    <div>
+      <h2>A set drawn for one person</h2>
+      <p>If your pair is not in the collection, or you want the goat drawn from your own reference, I make one set to order.</p>
+      <p>You tell me your two elements and the mood you want. I send a first look within three days, revise once, then deliver the phone, tablet and desktop files. Two slots a month.</p>
+      <p style="color:var(--paper)">$79 · three to five days</p>
+      <a class="btn" href="mailto:celeste.wallpaper@outlook.com?subject=Custom%20set">Ask about a custom set</a>
+    </div>
+    <div class="card-img"><img src="wood-water-cover.jpg" alt="Custom wallpaper set example"></div>
+  </div>
+</section>
+
+<section id="delivery">
+  <div class="wrap">
+    <div class="sec-head"><h2>Delivery, refunds and questions</h2></div>
+    <div class="includes">
+      <div class="inc"><div><b>How it arrives</b>As a zip of JPG files. After payment you land on a download page, and the same link comes to your email.</div></div>
+      <div class="inc"><div><b>How long it takes</b>Under a minute. If the link has not appeared in ten minutes, check spam, then write to me.</div></div>
+      <div class="inc"><div><b>Refunds</b>Digital files cannot be returned once downloaded, so I do not refund a completed download. If a file is broken, missing or the wrong size, I fix it or refund you in full.</div></div>
+      <div class="inc"><div><b>Wrong set?</b>Bought the wrong palette and have not downloaded it — write within 24 hours and I will swap it.</div></div>
+      <div class="inc"><div><b>Payments</b>Card, Apple Pay and Google Pay. Prices are in US dollars; your bank converts.</div></div>
+      <div class="inc"><div><b>Tax</b>Sales tax and VAT are added at checkout where the law requires it, and handled for you.</div></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="brand" style="margin-bottom:14px">Celeste</div>
+        <p style="margin:0;max-width:34ch">Original wallpapers, drawn one palette at a time. Made in small numbers, for people who were given two words.</p>
+      </div>
+      <div>
+        <div class="foot-title">Shop</div>
+        <p><a href="#collection">The collection</a><br>
+        <a href="#buy-bundle">Full set</a><br>
+        <a href="#custom">Custom set</a></p>
+      </div>
+      <div>
+        <div class="foot-title">Help</div>
+        <p><a href="refunds.html">Refund policy</a><br>
+        <a href="terms.html">Terms of service</a><br>
+        <a href="privacy.html">Privacy policy</a><br>
+        <a href="mailto:celeste.wallpaper@outlook.com">celeste.wallpaper@outlook.com</a></p>
+      </div>
+    </div>
+    <div class="legal">
+      © 2026 Celeste. All artwork is original and sold for personal use only. Redistribution, resale or use in commercial products is not permitted.
+      <br>Celeste is the designer of every file on this site. Payments are processed by Dodo Payments, which is the merchant of record for each order and handles sales tax and VAT.
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
