@@ -42,8 +42,7 @@
   .cell{border:1px solid var(--line);background:var(--ink-2)}
   .cell img{width:100%;aspect-ratio:9/19.5;object-fit:cover}
   .cell span{display:block;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted);padding:10px 12px}
-  #unlocked{display:none;border-top:1px solid var(--line);margin-top:56px;padding-top:44px}
-  #unlocked.on{display:block}
+  #unlocked{border-top:1px solid var(--line);margin-top:56px;padding-top:44px}
   #unlocked h2{font-size:clamp(26px,3.4vw,36px);margin:0 0 10px}
   #unlocked p{color:var(--muted);margin:0 0 26px;max-width:60ch}
   .dl{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:34px}
@@ -79,13 +78,7 @@
   <p class="eyebrow">Free download</p>
   <h1>Five wallpapers. No charge, no catch.</h1>
   <p>One for each mood — layered gold, soft dune, red ink, deep burgundy, a cold night lake. Phone size, 1080 px wide, ready for iPhone or Android.</p>
-  <p>Leave your email and the download opens right here. No spam, no daily letters — just a note when a new set is drawn.</p>
-
-  <form id="f">
-    <input type="email" id="email" placeholder="you@email.com" required>
-    <button type="submit" id="btn">Unlock the 5</button>
-  </form>
-  <p class="fine">We use your email only to send occasional new-set notes. Unsubscribe any time.</p>
+  <p>All five are already on this page, below. Tap a name, hold the image, save it. No email, no signup.</p>
 
   <div class="grid">
     <div class="cell"><img src="free/01-strata.jpg" alt="Layered gold strata wallpaper"><span>01 Strata</span></div>
@@ -110,6 +103,7 @@
       <p>The full collection is five complete sets — phone, iPad and desktop in every one, $19 each or all five for $45. Custom palettes drawn from your own birth chart are $65.</p>
       <a href="index.html#collection">See the collection</a>
     </div>
+    <p class="fine" style="margin-top:26px">Want a note when the next set is drawn? <a href="mailto:celeste.art.studio@outlook.com?subject=Celeste%20new%20set%20notes" style="color:var(--gold);text-decoration:none;border-bottom:1px solid var(--gold)">Send one line here</a> — about once a month, never more.</p>
   </div>
 </div>
 
@@ -120,23 +114,5 @@
   </div>
 </footer>
 
-<script>
-(function(){
-  var f=document.getElementById('f'),btn=document.getElementById('btn'),
-      mail=document.getElementById('email'),box=document.getElementById('unlocked');
-  function open(){box.classList.add('on');box.scrollIntoView({behavior:'smooth',block:'start'});}
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var addr=mail.value.trim();
-    if(!addr){return;}
-    btn.disabled=true;btn.textContent='Opening…';
-    fetch('https://formsubmit.co/ajax/587cd65e22d068315d35f77351ce6002',{
-      method:'POST',
-      headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({email:addr,_subject:'Celeste free pack request',source:'free.html'})
-    }).catch(function(){}).then(function(){open();});
-  });
-})();
-</script>
 </body>
 </html>
