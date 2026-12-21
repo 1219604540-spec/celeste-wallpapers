@@ -386,5 +386,16 @@
   </div>
 </footer>
 
+<script>
+(function(){
+  var ns='celeste2027';
+  function hit(k){try{fetch('https://abacus.jasoncameron.dev/hit/'+ns+'/'+k,{mode:'cors'}).catch(function(){})}catch(e){}}
+  hit('home');
+  document.addEventListener('click',function(e){
+    var a=e.target&&e.target.closest?e.target.closest('a.buy,a.btn-solid'):null;
+    if(a) hit('buy-click');
+  });
+})();
+</script>
 </body>
 </html>
