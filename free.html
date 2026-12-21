@@ -79,12 +79,8 @@
   <p>Five element palettes from the new year collection — metal and water, wood and water, wood and fire, fire and earth, metal and earth. Phone size, 1080 px wide, ready for iPhone or Android.</p>
   <p>Leave your email and the download opens right here on this page.</p>
 
-  <form id="f">
-    <input type="email" id="email" name="email" placeholder="you@email.com" autocomplete="email" required>
-    <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
-    <button type="submit" id="btn">Get the 5</button>
-  </form>
-  <p class="fine">One note a month at most, and only when a new set is drawn. Unsubscribe any time.</p>
+  <p style="margin:26px 0 10px"><a class="btn btn-solid" id="cta" href="https://celesteart.pocketsflow.com/6b2949aa5caa47faf88cdb71" target="_blank" rel="noopener">Get the 5 free wallpapers</a></p>
+  <p class="fine">Leave your email on the next page and the download opens at once. One note a month at most, unsubscribe any time.</p>
 
   <div class="grid">
     <div class="cell"><img src="free/01-metal-water.jpg" alt="Gold and blue marble wallpaper"><span>01 Metal + Water</span></div>
@@ -97,13 +93,7 @@
   <div id="unlocked">
     <h2>Your five are ready.</h2>
     <p>Tap a name to open the file, then hold and save it to your phone.</p>
-    <div class="dl">
-      <a href="free/01-metal-water.jpg" download>01 Metal + Water</a>
-      <a href="free/02-wood-water.jpg" download>02 Wood + Water</a>
-      <a href="free/03-wood-fire.jpg" download>03 Wood + Fire</a>
-      <a href="free/04-fire-earth.jpg" download>04 Fire + Earth</a>
-      <a href="free/05-metal-earth.jpg" download>05 Metal + Earth</a>
-    </div>
+    <p><a class="btn btn-solid" href="https://celesteart.pocketsflow.com/6b2949aa5caa47faf88cdb71" target="_blank" rel="noopener">Get the 5 free wallpapers</a></p>
     <div class="upsell">
       <h3>If you liked these</h3>
       <p>The full collection is five complete sets — phone, iPad and desktop in every one, $19 each or all five for $45. Custom palettes drawn from your own birth chart are $65.</p>
@@ -121,26 +111,11 @@
 
 <script>
 (function(){
-  var f=document.getElementById('f'),btn=document.getElementById('btn'),
-      mail=document.getElementById('email'),box=document.getElementById('unlocked');
-  function reveal(){
-    box.classList.add('on');
-    box.scrollIntoView({behavior:'smooth',block:'start'});
-  }
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var addr=(mail.value||'').trim();
-    if(!addr){return;}
-    btn.disabled=true;btn.textContent='Opening…';
-    fetch('https://formsubmit.co/ajax/587cd65e22d068315d35f77351ce6002',{
-      method:'POST',
-      headers:{'Content-Type':'application/json','Accept':'application/json'},
-      body:JSON.stringify({email:addr,_subject:'Celeste free pack request',source:'free.html'})
-    }).catch(function(){}).then(function(){
-      btn.textContent='Done';
-      reveal();
-    });
-  });
+  var ns='celeste2027';
+  function hit(k){try{fetch('https://abacus.jasoncameron.dev/hit/'+ns+'/'+k,{mode:'cors'}).catch(function(){})}catch(e){}}
+  hit('free');
+  var c=document.getElementById('cta');
+  if(c){c.addEventListener('click',function(){hit('free-click')});}
 })();
 </script>
 </body>
